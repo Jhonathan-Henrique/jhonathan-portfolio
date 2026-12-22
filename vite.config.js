@@ -17,5 +17,6 @@ const secoes = () => ({
 
 export default defineConfig({
   plugins: [secoes()],
+  base: './', // caminhos relativos: funciona na raiz de um domínio e em subpasta (GitHub Pages)
   build: { target: 'es2022', assetsInlineLimit: 0 },
 });
