@@ -262,7 +262,7 @@
   }
   .hero__esq { position: relative; left: auto; top: auto; width: auto; margin-top: -12%; }
   .hero__ola { font-size: 52px; }
-  .hero__nome { font-size: 104px; }
+  .hero__nome { font-size: min(104px, calc((100vw - 2 * var(--margem)) / 4.5)); } /* cabe "Jhonathan." em qualquer largura */
   .hero__cargo { font-size: 22px; margin-top: 18px; }
   .hero__texto { max-width: none; font-size: 16px; }
   .hero__botao { display: flex; }

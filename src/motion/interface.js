@@ -137,7 +137,7 @@ function formulario(form) {
     e.preventDefault();
     const d = new FormData(form);
     const corpo = `Nome: ${d.get('nome')}\nE-mail: ${d.get('email')}\n\nO que se repete:\n${d.get('tarefa')}`;
-    location.href = `mailto:oi@kairo.dev?subject=${encodeURIComponent('Diagnóstico')}&body=${encodeURIComponent(corpo)}`;
+    location.href = `mailto:Jhonathan.Engineer@gmail.com?subject=${encodeURIComponent('Diagnóstico')}&body=${encodeURIComponent(corpo)}`;
   });
 }
 
@@ -147,6 +147,4 @@ export function interface_() {
   document.querySelectorAll('.comp').forEach(comparador);
   document.querySelectorAll('.sanfona').forEach(sanfona);
   document.querySelectorAll('.form__corpo').forEach(formulario);
-  // o play do card do contato é o "montar de novo" da barra
-  document.querySelector('.replay__play')?.addEventListener('click', () => document.querySelector('.barra__refaz')?.click());
 }

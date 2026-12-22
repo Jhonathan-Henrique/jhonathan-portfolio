@@ -230,9 +230,10 @@ html.sem-agentes .replay [data-com-agentes] { display: none; }
   .replay { grid-column: 1 / -1; justify-self: center; }
 }
 @media (max-width: 760px) {
-  .contato__grade { grid-template-columns: 1fr; gap: 44px; }
+  .contato__grade { grid-template-columns: minmax(0, 1fr); gap: 44px; }
   .contato__texto { font-size: 16px; }
-  .canal__txt strong { font-size: 17px; }
+  .canal { grid-template-columns: 46px minmax(0, 1fr) 20px; column-gap: 14px; }
+  .canal__txt strong { font-size: 15.5px; overflow-wrap: anywhere; }
   .replay { justify-self: center; max-width: 330px; rotate: 3deg; }
   .replay__grande { font-size: 54px; }
   .form__corpo { grid-template-columns: 1fr; }
