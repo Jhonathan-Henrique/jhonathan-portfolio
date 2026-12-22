@@ -1,4 +1,4 @@
-/* 01 Projetos: filtro em abas com busca, três cards, faixa das ferramentas. E o bastidor (rascunho → no ar). */
+/* 01 Projetos: filtro em abas com busca, quatro cards, faixa das ferramentas. E o bastidor (rascunho → no ar). */
 .projetos__barra {
   display: flex;
   align-items: stretch;
@@ -31,8 +31,8 @@
 
 .projetos__grade {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: calc(28 * var(--su));
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(40 * var(--su)) calc(28 * var(--su));
   margin-top: calc(28 * var(--su));
 }
 .projeto { transition: opacity 0.35s var(--ease), filter 0.35s var(--ease); }
